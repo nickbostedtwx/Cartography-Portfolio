@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+            <title></title>
+
+        <!--custom stylesheet-->
+        <link rel="stylesheet" href="css/style.css">
+        <!--external stylesheets-->
+        <link rel="stylesheet" href="lib/scrollmap.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"> 
+
+    </head>
+
+    <body>
+        <div class="content">
+             <!--title block, background image is title image-->
+            <div class="row" style="background-image:url(assets/New\ Title.png);">
+                <div class="center title">
+                    <!--title text-->
+                    <h1>Abstract Expressionism the 20th Century</h1>
+                    <!--subtitle or author-->
+                    <p class="author">Nick Bostedt</p>
+                </div>
+            </div>
+            <!--text content block-->
+            <div class="row">
+                <div class="center">
+                    <p>This explainer describes a web map based on the style of the abstract expressionism movement of the 20th Century, as seen in MMoCA's "Extended Play: A-Side" exhibit in Summer '26.</p>
+                </div>
+            </div>
+            <!--side by side text and image-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/Viangle III.jpg">
+                    <img class="fit" src="assets/Marmara VIs.jpg">
+                    <img class="fit" src="assets/Port aux Basques.jpg">
+                </div>
+                <div class="right">
+                    <p class="vert-center">The map makes use vibrant colors with sharp lines, as is seen throughout three key pieces; "Marmara VIs", "Viangle III", and "Port aux Basques".
+                    Colors remain smooth to keep with the rise of the expressionist movement in the late 1960s when these inspirational pieces were created alongside the rise of jazz music in the US.
+                    The basemap is intended to follow a somewhat similar view to satellite, as this time period does coincide with the first satellite imagery from space.
+                    </p>
+                </div>
+            </div>
+
+            <!--background images with text scrolling over them (sidecar)-->
+            <div class="scroll-container">    
+                <!--background images-->
+                <div class="background-item">
+                    <img src="assets/SLC.png" data-slide="1" class="fit">
+                    <img src="assets/Northwoods.png" data-slide="2" class="fit hidden">
+                    <img src="assets/Smoky Mountains.png" data-slide="3" class="fit hidden">
+                    <img src="assets/DFW.png" data-slide="4" class="fit hidden">
+                    <img src="assets/World.png" data-slide="5" class="fit hidden">
+                </div>
+                <!--foreground text blocks-->
+                <div class="foreground-item">
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">This is how the Salt Lake City area looks.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">Natural areas, such as the Wisconsin Northwoods...</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">...and the Great Smoky Mountains are designed to appear more vibrant to the appeal of the brighter painting style and growing environmentalism movement of the mid-late 1900s.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">Sharp linework is represented by human-developed features, including roads and airports.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">Finally, a look at the furthest zoom out, showing the smooth colors and subtle connections present throughout everything.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="center-wide">
+                    <!-- Slideshow container -->
+                    <div class="slideshow-container">
+                        <!--slideshow content goes here-->
+                        <div class="slide">
+                            <img src="assets/Continent.png">
+                            <p class="caption">A continental view of the overall style.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Midwest.png">
+                            <p class="caption">A regional view focused on parts of the Midwest.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Madison.png">
+                            <p class="caption">A localized view of southern Wisconsin centered on Madison.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Bascom.png">
+                            <p class="caption">A view of Bascom Hill and surrounding parts of the UW campus.</p>
+                        </div>
+                        <!-- Next and previous buttons -->
+                        <a class="prev">&#10094;</a>
+                        <a class="next">&#10095;</a>
+
+                        <!-- The dots/circles -->
+                        <div class="slideshow-dots">
+                            <span class="dot" id="1"></span>
+                            <span class="dot" id="2"></span>
+                            <span class="dot" id="3"></span>
+                            <span class="dot" id="4"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="center-wide">
+                    <iframe width='100%' height='400px' src="https://api.mapbox.com/styles/v1/nickbostedtwx/cmwme5lqv00g101rw35f84vc7.html?title=false&access_token=pk.eyJ1Ijoibmlja2Jvc3RlZHR3eCIsImEiOiJjbXcycmIzbmEwMjdqMnlwejMzZjljY2V2In0.D1RSfDbgKy3EjCBQYMAEJQ&zoomwheel=false#0/0/0" title="Blank" style="border:none;"></iframe>
+                </div>
+            </div>
+
+            <!--credits-->
+            <div class="row no-margin">
+                <div class="center">
+                    <div class="credits">
+                        <p><b>Credits:</b></p>
+                        <p>Map created with Mapbox Studio</p>
+                        <p>Data from openstreetmap</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!--external scripts-->
+        <script type="text/javascript" src="lib/scrollmap.js"></script>
+    </body>
+</html>
